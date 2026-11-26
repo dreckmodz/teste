@@ -1,0 +1,45 @@
+{
+  "catalogo_aplicativos": {
+    "versao_schema": "1.0",
+    "ultima_atualizacao": "2026-11-26T00:00:00Z",
+    "total_aplicativos": 3,
+    "aplicativos": [
+      {
+        "identificador": "com.whatsapp",
+        "nome": "WhatsApp Messenger",
+        "versao": "2.24.10.78",
+        "url_download": "https://exemplo.com/whatsapp.apk",
+        "metadados": {
+          "desenvolvedor": "Meta Platforms, Inc.",
+          "tamanho_bytes": 65432100,
+          "data_publicacao": "2026-11-20",
+          "categoria": "Comunicação"
+        }
+      },
+      {
+        "identificador": "com.instagram.android",
+        "nome": "Instagram",
+        "versao": "320.0.0.42",
+        "url_download": "https://exemplo.com/instagram.apk",
+        "metadados": {
+          "desenvolvedor": "Meta Platforms, Inc.",
+          "tamanho_bytes": 58901234,
+          "data_publicacao": "2026-11-18",
+          "categoria": "Redes Sociais"
+        }
+      },
+      {
+        "identificador": "com.facebook.katana",
+        "nome": "Facebook",
+        "versao": "450.0.0.60",
+        "url_download": "https://exemplo.com/facebook.apk",
+        "metadados": {
+          "desenvolvedor": "Meta Platforms, Inc.",
+          "tamanho_bytes": 71234567,
+          "data_publicacao": "2026-11-15",
+          "categoria": "Redes Sociais"
+        }
+      }
+    ]
+  }
+}
