@@ -1,12 +1,12 @@
 {
   "APK_NETFLIX": {
-    "ID_programa": "WhatsApp Messenger",
+    "ID_programa": "Teste.apk",
     "url_download": "https://exemplo.com/whatsapp.apk",
     "metadados": {
-        "Nome": "WhatsApp",
-        "versao": "2.24.10.78",
-        "tamanho_megas": 100, 
-        "data_publicacao": "2026-11-20", 
+        "Nome": "Teste",
+        "versao": "9.9.9",
+        "tamanho_megas": 10, 
+        "data_publicacao": "2026-11-29", 
         "categoria": "Comunicação"
     }
   }
