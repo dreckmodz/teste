@@ -1,1 +1,12 @@
-
+{
+  "APK_NETFLIX": {
+    "ID_netflix": "WhatsApp Messenger",
+    "url_download": "https://exemplo.com/whatsapp.apk",
+    "metadados": {
+        "versao": "2.24.10.78",
+        "tamanho_megas": 100, 
+        "data_publicacao": "2026-11-20", 
+        "categoria": "Comunicação"
+    }
+  }
+}
