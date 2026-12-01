@@ -1,9 +1,9 @@
 {
   "APK_NETFLIX": {
-    "ID_programa": "Teste.apk",
+    "ID_programa": "",
     "url_download": "https://pub-3054524c08504e08a62e9d8a0cb8014e.r2.dev/seeke.apk",
     "metadados": {
-        "Nome": "Teste",
+        "Nome": "Seeke",
         "versao": "9.9.9",
         "tamanho_megas": 10, 
         "data_publicacao": "2026-11-29", 
