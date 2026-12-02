@@ -1,6 +1,6 @@
 {
   "APK_NETFLIX": {
-    "imagem": "",
+    "imagem": "https://raw.githubusercontent.com/dreckmodz/teste/refs/heads/main/logo.png",
     "url_download": "https://pub-3054524c08504e08a62e9d8a0cb8014e.r2.dev/seeke.apk",
     "metadados": {
         "Nome": "Seeke",
